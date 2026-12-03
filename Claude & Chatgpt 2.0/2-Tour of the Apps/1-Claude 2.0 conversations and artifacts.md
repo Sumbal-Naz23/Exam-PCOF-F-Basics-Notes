@@ -1,4 +1,4 @@
-# Claude 2.0: Conversations and Artifacts: Quick Revision Notes
+# Claude 2.0: Conversations and Artifacts
 
 ## Two Places to Work
 Claude desktop app mein **do main jagahein** hain: **Conversations** aur **Code tab**.
@@ -68,10 +68,8 @@ Claude desktop app mein **do main jagahein** hain: **Conversations** aur **Code 
 3. **Soch sakte hain:** artifact **Claude ko khud call** kar sakta hai, isliye **shared tool** sawalon ke jawab de sakta hai ya **coach** kar sakta hai. **Har person ka use usi ke plan** se count hota hai, **creator ke nahi**. (Agar aap kuch **bechna** chahte ho to ye **matter** karta hai: **From Skills to Income** page.)
 4. **Apps ban sakte hain:** **Mac ya Windows** par desktop app mein artifact ke **title menu** se **Install as app** chuno. Usay **apni window aur icon** milta hai. **Wahi artifact** hai, **Claude account** se signed in, **alag sign-in nahi**. Ye **pages aur small tools** ke liye hai, **Docs, Slides, Sheets** ke liye nahi.
    - App **web page se zyada** maang sakta hai: **notifications** bhejna, **menu bar item**, ya **full access** (programs chalana aur **files change** karna). Aap **har request** par jawab dete ho.
-   - **Full access sirf us app ko do jise banane wale par aap bharosa karte ho**, kyunke Anthropic **install se pehle apps ko review nahi karta**.
+   - **Full access sirf us app ko do jise banane wale par aap bharosa karte ho**, kyunke Anthropic **install se pehle apps ko review nahi karta**
 
-## Quiz Answer
-**Manual par Claude naya tool use karne ya naya site kholne se pehle poochta hai.**
 
 ## One-Line Takeaway
 > **Ab ek conversation hi chat bhi hai aur task bhi. Auto/Manual se aap control karte ho, aur artifacts aapka finished, editable, shareable kaam hain.**

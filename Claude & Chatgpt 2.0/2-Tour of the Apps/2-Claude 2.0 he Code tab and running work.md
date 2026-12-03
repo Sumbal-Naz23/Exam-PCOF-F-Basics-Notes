@@ -1,4 +1,4 @@
-# Claude 2.0: The Code Tab and Running Work: Quick Revision Notes
+# Claude 2.0: The Code Tab and Running Work
 
 ## Main Idea
 - **Code tab** = Claude desktop app ka wo hissa jahan **Claude Code** files aur folders par kaam karta hai.
@@ -143,9 +143,6 @@ Ye sab **four parts of a brief** se match karte hain (**One job, start to finish
 > *"Show what you checked and what the checks found, and list anything you could not verify."*
 - Is se aap **evidence** review karte ho, **claim** nahi.
 - Agar pata na ho aap kya chahte ho, to Claude se kaho ke wo aap ka **interview** le jab tak wo khud **brief likh** sake. Phir us brief se **fresh session** shuru karo.
-
-## Quiz Answer
-**Context card dikhata hai: Claude ek waqt mein kitna kuch "yaad" (hold) kar raha hai.** (Option **D**)
 
 ## One-Line Takeaway
 > **Code tab mein kaam sessions, projects aur /goal se chalta hai, lekin goal meet hona sirf evidence hai, permission nahi, aur final check hamesha aap karte ho.**

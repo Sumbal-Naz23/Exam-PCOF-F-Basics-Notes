@@ -1,8 +1,8 @@
-# How the Panaversity Team Works: Quick Revision Notes
+# How the Panaversity Team Works
 
 ## Main Idea
 - **Panaversity** (is book ki team) **Claude** aur **ChatGPT** dono roz apne kaam mein use karti hai.
-- Is page ka kaam copy karna zaroori nahi hai, **day one** par nahi.
+- Is page ka kaam copy karna zaroori nahi hai, **day one** par nahi
 
 ## The Panaversity AI Method (5 Steps)
 1. **Understand and define the problem:** kya chahiye, kyun zaroori hai, aur kaise pata chalega ke **done** hai. (Job ka pehla **10 percent**)
@@ -104,8 +104,5 @@ Teen words jo **mix** ho jate hain:
 - Instructions ki har change ko **person approve** karta hai, kyunke Claude **har agli job** mein unhe follow karta hai.
 - **Case 1** is method ki ek shaam dikhata hai, aur **practice lab** ka **Task 4** aapko khud try karne deta hai.
 
-## Quiz Answer
-**Different AI aksar wo problems notice karta hai jo Claude se miss ho gayi.**
-
 ## One-Line Takeaway
-> **AI kaam karta hai aur rounds mein improve karta hai, doosra AI review karta hai, lekin check aur final commit hamesha ek person karta hai.**
+> **AI kaam karta hai aur rounds mein improve karta hai, doosra AI review karta hai, lekin check aur final commit hamesha ek person karta hai**

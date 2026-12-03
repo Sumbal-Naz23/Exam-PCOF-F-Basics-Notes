@@ -1,4 +1,4 @@
-# Practice Lab: Quick Revision Notes
+# Practice Lab
 
 ## Main Idea
 - **5 chhoti hands-on exercises**, **free account** se ho sakti hain.

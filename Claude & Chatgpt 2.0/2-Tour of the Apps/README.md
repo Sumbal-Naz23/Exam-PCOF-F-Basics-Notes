@@ -1,4 +1,4 @@
-# Tour of the Apps: Quick Revision Notes
+# Tour of the Apps
 
 ## Main Idea
 - Ye **The New Way of Working** ke peeche ka **detailed tour** hai.
@@ -32,9 +32,6 @@
 - **Rollout dates** aur **plan details** **footnotes** mein hain.
 - App **different** dikhe to **vendor ka help page** authority hai, aur **ideas wahi** rehte hain.
 - **† (dagger)** wale sources verify karte waqt **open nahi** ho sake. Un se liye gaye facts **dusre sources** se **confirm** hue the.
-
-## Quiz Answer
-**(reported) = fact walkthroughs ya news se aaya hai, vendor documentation se nahi.**
 
 ## One-Line Takeaway
 > **Tour ko skim karo, jab zaroorat ho wapas aao, aur (reported) wali baat ko kam certain samjho.**

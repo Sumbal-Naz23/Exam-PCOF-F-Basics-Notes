@@ -1,4 +1,4 @@
-# ChatGPT 2.0: Quick Revision Notes
+# ChatGPT 2.0
 
 ## Main Idea
 - **Agar aap software nahi banate**, to **2 parts skip** karo (ye **builders** ke liye hain):
@@ -101,9 +101,6 @@ Desktop app mein **permission modes** mein se ek chuno:
 - **Reasoning effort** (OpenAI ka **effort** ka naam) **medium** se shuru karo, aur sirf tab badhao jab **faida time aur cost ke laayak** ho.
 - Chalta hua **prompt chhota** karna ho to **ek waqt mein ek group** of instructions hatao, phir **wahi test tasks dobara** chalao aur results **compare** karo.
 - Isliye **ek hi brief dono apps** par chalta hai, aur book briefing **ek baar** sikhati hai, har app ke liye alag nahi.
-
-## Quiz Answer
-**Claude ke liye likha hua achha brief ChatGPT Work mein bhi wahi use karo, kyunke wo dono par chalta hai.** (Option **B**)
 
 ## One-Line Takeaway
 > **ChatGPT ek app mein Chat, Work aur Codex deta hai. Work lambe jobs karta hai aur permission modes control karte hain wo kitna bina poochhe kar sakta hai, aur ek hi brief dono apps par chalta hai.**

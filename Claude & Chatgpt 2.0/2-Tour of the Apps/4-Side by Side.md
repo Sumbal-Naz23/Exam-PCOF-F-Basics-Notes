@@ -1,4 +1,4 @@
-# Side by Side: Quick Revision Notes
+# Side by Side
 
 ## Main Idea
 - Ye page **Claude, ChatGPT** aur **open-source (OpenCode)** ko **feature by feature compare** karta hai.
@@ -54,9 +54,6 @@
 - Kisi vendor ki documentation ye **nahi batati**: kaun sa app **behtar reason** karta hai, **spreadsheet mein kam errors** karta hai, **zyada web tasks** poore karta hai, ya aapka **data zyada safe** rakhta hai.
 - **Aasan interface** friction kam kar sakta hai, lekin **sahi result** ya **sound permission boundary** ki jagah **nahi** le sakta.
 - **Sirf ek hi fair comparison hai:** **same job, same inputs, same "Done when" sentence, same limits**, **kai baar** chalao, aur results ko **har run ki chhodi hui files** se check karo, **worker ke apne kaam ke account** se **kabhi nahi**.
-
-## Quiz Answer
-**OpenCode ki main strength: ye kai companies ke models use kar sakta hai, apne computer par bhi.** (Option **D**)
 
 ## One-Line Takeaway
 > **Dono apps lagbhag barabar kaam karti hain. Asli farq permissions ka hai, aur apps ko fairly compare karne ka sirf ek tareeqa hai: same job do aur results khud check karo.**

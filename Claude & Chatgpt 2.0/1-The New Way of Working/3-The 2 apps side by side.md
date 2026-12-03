@@ -1,7 +1,7 @@
-# The Two Apps Side by Side: Quick Revision Notes
+# The Two Apps Side by Side
 
 ## Main Idea
-- **Claude** aur **ChatGPT**, dono ab poori jobs kar sakte hain.
+- **Claude** aur **ChatGPT**, dono ab poori jobs kar sakte hain
 - Asli farq ye hai ke har **feature** kahan milta hai.
 
 ## Where Do You Find Each Feature?
@@ -31,9 +31,6 @@
 - **Open-source:** jinka code koi bhi **read** aur **change** kar sakta hai (jaise **OpenCode**).
 - Inhe aap **apne computer** par chala sakte ho.
 - **Part III** mein cover hote hain.
-
-## Quiz Answer
-**Claude: bas ask karo. ChatGPT: Work switch on karo.**
 
 ## One-Line Takeaway
 > **Dono apps whole jobs kar sakti hain. Farq ye hai ke Claude mein bas poochho, aur ChatGPT mein Work switch on karo.**

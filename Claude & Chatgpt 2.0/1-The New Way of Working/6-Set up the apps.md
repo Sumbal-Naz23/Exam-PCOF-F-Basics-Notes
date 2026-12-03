@@ -1,4 +1,4 @@
-# Set Up the Apps: Quick Revision Notes
+# Set Up the Apps
 
 ## Main Idea
 - Practice lab se pehle **ek app** ready karo.
@@ -82,10 +82,6 @@ App aapke type kiye hue text ki ek **copy** rakhti hai. Do **switches** decide k
 ## Optional: Claude App Without a Claude Plan
 - Claude app **doosri company ke model** par bhi chal sakta hai.
 - **Appendix** batata hai kaise, aur aap kya **chhodte** ho.
-
-## Quiz Answer
-**Manual par Claude naya tool use karne ya naya site kholne se pehle poochta hai.**
-- **Galat answer C:** Manual mein bhi Claude **kaam** karta hai, bas **pehle poochta** hai.
 
 ## One-Line Takeaway
 > **Training aur Memory abhi choose karo, aur pehli jobs ke liye Auto ko Manual par rakho, taake Claude kuch naya karne se pehle aap se poochhe.**

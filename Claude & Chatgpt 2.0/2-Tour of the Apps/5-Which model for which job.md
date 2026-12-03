@@ -1,4 +1,4 @@
-# Which Model for Which Job: Quick Revision Notes
+# Which Model for Which Job
 
 ## Main Idea
 - Dono apps mein **model chun** sakte ho, aur dono vendors ki salah ek hi hai: **brief** aur **effort setting** aksar **model se zyada matter** karte hain.
@@ -47,9 +47,6 @@
 
 ## Try It Yourself
 - **New Way of Working** ka **practice lab**: **5 chhote hands-on tasks**, **free account** se.
-
-## Quiz Answer
-**Anthropic zyada tar kaam ke liye Opus 5.5 recommend karta hai.** (Option **A**)
 
 ## One-Line Takeaway
 > **Pehle recommended model se shuru karo, effort aur brief theek karo, aur model tab badlo jab job fail ho ya routine/fast ho. High-stakes mein hamesha ek insaan sign off kare.**

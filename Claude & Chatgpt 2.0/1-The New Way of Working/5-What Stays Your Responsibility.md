@@ -1,9 +1,9 @@
-# What Stays Your Responsibility: Quick Revision Notes
+# What Stays Your Responsibility
 
 ## Main Idea
 - Apps ne badla: kaam **kaise shuru** hota hai, **kahan** hota hai, aur **kitni der** chal sakta hai.
-- Apps ne **nahi** badla: result ki **responsibility** kis ki hai.
-- Responsibility hamesha **aapki** hai.
+- Apps ne **nahi** badla: result ki **responsibility** kis ki hai
+- Responsibility hamesha **aapki** hai
 
 ## The 4 Rules (Jo Aapke Paas Rehte Hain)
 
@@ -29,9 +29,6 @@
 ## Aage Kahan Seekhenge
 - **Part II** in rules ko sikhata hai.
 - **Part 0** unke peeche ki skills sikhata hai, **AI fluency** mein.
-
-## Quiz Answer
-**Payment run saare checks pass kar le to ye dikhata hai: kaam done hone ka evidence hai, lekin paying allowed nahi hai.**
 
 ## One-Line Takeaway
 > **Checks evidence dete hain, permission nahi. Asli limit permissions lagati hain, brief ke words nahi, aur responsibility hamesha aapki hai.**
