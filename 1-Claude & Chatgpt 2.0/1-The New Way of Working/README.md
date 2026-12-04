@@ -15,7 +15,7 @@
 - Ab sabse useful skill hai: **work achhe se hand over karna aur achhe se check karna.**
 
 ## What Should We Call These Apps?
-- **Agentic AI platforms:** aam naam. **Agentic** ka matlab hai AI **khud** step by ste aapke diye goal ki taraf kaam kar sakta hai
+- **Agentic AI platforms:** aam naam. **Agentic** ka matlab hai AI **khud** step by step aapke diye goal ki taraf kaam kar sakta hai
 - **Platform:** wo software jis par kaam chalta hai
 - Problem: ye naam sirf **AI** par focus karta hai Lekin apps ye bhi deti hain
   - AI ko kaam karne ke liye ek **computer**
